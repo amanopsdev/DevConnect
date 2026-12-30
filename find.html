@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Find people - DevConnect</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top bar: the site name and the menu -->
+  <header>
+    <div class="container bar">
+      <a class="logo" href="index.html">DevConnect</a>
+      <nav>
+        <a href="find.html" class="current">Find people</a>
+        <a href="requests.html">Requests</a>
+        <a href="my-profile.html">My profile</a>
+        <a href="index.html">Log out</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="band">
+      <div class="container">
+        <h1>Find people</h1>
+        <div class="filters">
+          <div class="wide">
+            <label for="search">Search</label>
+            <input id="search" type="search" placeholder="Name or project">
+          </div>
+          <div class="narrow">
+            <label for="skill">Skill</label>
+            <select id="skill"><option value="">Any skill</option></select>
+          </div>
+          <label class="check"><input id="free-now" type="checkbox"> Free now</label>
+        </div>
+      </div>
+    </section>
+
+    <section class="container">
+      <p id="count" class="small" role="status"></p>
+      <!-- script.js fills this list -->
+      <ul id="people" class="list"></ul>
+    </section>
+  </main>
+
+  <!-- Bottom bar -->
+  <footer>
+    <div class="container bar">
+      <span>DevConnect, a college project. The people and projects shown are examples.</span>
+      <a href="about.html">About and contact</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

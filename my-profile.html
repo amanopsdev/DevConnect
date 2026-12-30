@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My profile - DevConnect</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top bar: the site name and the menu -->
+  <header>
+    <div class="container bar">
+      <a class="logo" href="index.html">DevConnect</a>
+      <nav>
+        <a href="find.html">Find people</a>
+        <a href="requests.html">Requests</a>
+        <a href="my-profile.html" class="current">My profile</a>
+        <a href="index.html">Log out</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="band">
+      <div class="container row">
+        <div>
+          <h1 id="my-name"></h1>
+          <p id="my-course" class="small"></p>
+          <p id="my-about"></p>
+          <p><strong>Skills:</strong> <span id="my-skills"></span></p>
+        </div>
+        <a class="button outline" href="edit-profile.html">Edit profile</a>
+      </div>
+    </section>
+
+    <section class="container">
+      <div class="row">
+        <h2>My projects</h2>
+        <button id="add-project" class="button">Add project</button>
+      </div>
+      <form id="project-form" class="panel form" hidden>
+        <label for="title">Project name</label>
+        <input id="title" type="text" required>
+        <label for="text">What does it do?</label>
+        <textarea id="text" rows="3" required></textarea>
+        <label for="need">Who do you need?</label>
+        <select id="need">
+          <option>Frontend developer</option>
+          <option>Backend developer</option>
+          <option>ML developer</option>
+          <option>Designer</option>
+          <option value="">Nobody, it is finished</option>
+        </select>
+        <button class="button">Save project</button>
+        <button type="button" class="button outline" id="cancel-project">Cancel</button>
+      </form>
+      <ul id="my-projects" class="list"></ul>
+    </section>
+  </main>
+
+  <!-- Bottom bar -->
+  <footer>
+    <div class="container bar">
+      <span>DevConnect, a college project. The people and projects shown are examples.</span>
+      <a href="about.html">About and contact</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

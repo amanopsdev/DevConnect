@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Log in - DevConnect</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top bar: the site name and the menu -->
+  <header>
+    <div class="container bar">
+      <a class="logo" href="index.html">DevConnect</a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="find.html">Find people</a>
+        <a href="about.html">About</a>
+        <a href="login.html" class="current">Log in</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="band">
+      <div class="container">
+        <!-- Shown first -->
+        <form id="signup-form" class="box form center">
+          <h1>Sign up</h1>
+          <label for="signup-name">Name</label>
+          <input id="signup-name" type="text" required>
+          <label for="signup-email">Email</label>
+          <input id="signup-email" type="email" required>
+          <label for="signup-password">Password</label>
+          <input id="signup-password" type="password" minlength="8" required>
+          <button class="button">Sign up</button>
+          <p>Already have an account? <button type="button" class="link" id="show-login">Log in</button></p>
+        </form>
+
+        <!-- Hidden until "Log in" is clicked -->
+        <form id="login-form" class="box form center" hidden>
+          <h1>Log in</h1>
+          <label for="login-email">Email</label>
+          <input id="login-email" type="email" required>
+          <label for="login-password">Password</label>
+          <input id="login-password" type="password" required>
+          <button class="button">Log in</button>
+          <p>New here? <button type="button" class="link" id="show-signup">Sign up</button></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Bottom bar -->
+  <footer>
+    <div class="container bar">
+      <span>DevConnect, a college project. The people and projects shown are examples.</span>
+      <a href="about.html">About and contact</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,319 @@
+/* ---------- Colours used on every page ---------- */
+:root {
+  --green: #17563b;
+  --light-green: #dcebe2;
+  --yellow: #ffdf85;
+  --light-yellow: #fff1c9;
+  --text: #222222;
+  --grey-text: #4a4a4a;
+  --line: #d6d6d6;
+}
+
+/* ---------- Basics ---------- */
+* {
+  box-sizing: border-box;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  color: var(--text);
+  background: white;
+  font-family: "Source Sans 3", "Segoe UI", Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+h1, h2, h3 {
+  line-height: 1.2;
+  margin: 0 0 10px;
+}
+
+h1 { font-size: 38px; }
+h2 { font-size: 26px; }
+h3 { font-size: 20px; margin-bottom: 4px; }
+
+p {
+  margin: 0 0 12px;
+  max-width: 680px;
+}
+
+/* Pushes the footer to the bottom on short pages */
+main {
+  flex: 1;
+}
+
+p + h2, .list + h2 {
+  margin-top: 28px;
+}
+
+.panel + .list {
+  margin-top: 24px;
+}
+
+a {
+  color: var(--green);
+}
+
+.small {
+  color: var(--grey-text);
+}
+
+/* Keeps the content in the middle of the page */
+.container {
+  max-width: 1048px;
+  margin: 0 auto;
+  padding: 36px 24px;
+}
+
+/* ---------- Top and bottom bars ---------- */
+header, footer {
+  background: var(--green);
+  color: white;
+}
+
+.bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 4px 28px;
+  padding-top: 14px;
+  padding-bottom: 14px;
+}
+
+header a, footer a {
+  color: white;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 18px;
+}
+
+nav a {
+  padding: 8px 0;
+  text-decoration: none;
+}
+
+nav a.current {
+  font-weight: bold;
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+
+/* ---------- Coloured areas ---------- */
+.hero { background: var(--yellow); }
+.band { background: var(--light-green); }
+
+.hero h1 { font-size: 44px; }
+
+.intro {
+  font-size: 20px;
+  margin-bottom: 24px;
+}
+
+.box, .panel {
+  border-radius: 4px;
+  padding: 24px;
+}
+
+.box { background: white; }
+.panel { background: var(--light-yellow); }
+
+/* ---------- Placing things side by side ---------- */
+.columns, .filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 40px 56px;
+}
+
+.filters {
+  align-items: flex-end;
+  gap: 14px 16px;
+}
+
+.wide { flex: 3 1 280px; min-width: 0; }
+.narrow { flex: 2 1 200px; min-width: 0; }
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px 32px;
+}
+
+/* ---------- Lists with a line between items ---------- */
+.list {
+  list-style: none;
+  margin: 0 0 32px;
+  padding: 0;
+}
+
+.list li {
+  border-top: 1px solid var(--line);
+  padding: 16px 0;
+}
+
+.list p {
+  margin-bottom: 2px;
+  overflow-wrap: anywhere;
+}
+
+.person {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 18px;
+}
+
+.person-text {
+  flex: 1 1 220px;
+}
+
+/* The yellow square with a person's initials */
+.initials {
+  width: 48px;
+  height: 48px;
+  border-radius: 4px;
+  background: var(--yellow);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+/* The coloured label on a request */
+.label {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 4px;
+  font-weight: bold;
+  background: #ececec;
+  margin-bottom: 10px;
+}
+
+.label.waiting { background: var(--yellow); }
+.label.accepted { background: #cfe6d9; }
+
+/* ---------- Buttons ---------- */
+.button {
+  display: inline-block;
+  padding: 10px 20px;
+  border: 1px solid var(--green);
+  border-radius: 4px;
+  background: var(--green);
+  color: white;
+  font: inherit;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.button.outline {
+  background: white;
+  color: var(--green);
+}
+
+.button:hover { background: #0c3423; color: white; }
+
+.link {
+  padding: 8px 0;
+  border: 0;
+  background: none;
+  color: var(--green);
+  font: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+/* ---------- Forms ---------- */
+.form { max-width: 600px; }
+.center { max-width: 470px; margin: 0 auto; }
+
+label, legend {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+input, select, textarea {
+  display: block;
+  width: 100%;
+  min-height: 44px;
+  padding: 9px 12px;
+  margin-bottom: 16px;
+  border: 1px solid #767676;
+  border-radius: 4px;
+  background: white;
+  color: var(--text);
+  font: inherit;
+}
+
+.filters input, .filters select { margin-bottom: 0; }
+
+fieldset {
+  border: 0;
+  margin: 0 0 16px;
+  padding: 0;
+}
+
+.checks {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.check {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  margin: 0;
+  font-weight: normal;
+}
+
+.check input {
+  width: 20px;
+  min-height: 20px;
+  height: 20px;
+  margin: 0;
+  accent-color: var(--green);
+}
+
+a:focus-visible, button:focus-visible, input:focus-visible,
+select:focus-visible, textarea:focus-visible {
+  outline: 3px solid #222222;
+  outline-offset: 2px;
+}
+
+header a:focus-visible, footer a:focus-visible {
+  outline-color: var(--yellow);
+}
+
+/* ---------- Phones ---------- */
+@media (max-width: 600px) {
+  h1, .hero h1 { font-size: 34px; }
+  .steps, .checks { grid-template-columns: 1fr; }
+  nav { gap: 0 14px; }
+}

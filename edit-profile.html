@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Edit profile - DevConnect</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top bar: the site name and the menu -->
+  <header>
+    <div class="container bar">
+      <a class="logo" href="index.html">DevConnect</a>
+      <nav>
+        <a href="find.html">Find people</a>
+        <a href="requests.html">Requests</a>
+        <a href="my-profile.html" class="current">My profile</a>
+        <a href="index.html">Log out</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="band">
+      <div class="container">
+        <h1>Your profile</h1>
+        <p>Other students will see this when they search.</p>
+      </div>
+    </section>
+
+    <section class="container">
+      <form id="profile-form" class="form">
+        <label for="full-name">Name</label>
+        <input id="full-name" type="text" required>
+        <label for="course">Year and course</label>
+        <input id="course" type="text" required>
+        <label for="about">About you</label>
+        <textarea id="about" rows="3"></textarea>
+        <fieldset>
+          <legend>Skills</legend>
+          <!-- script.js adds one checkbox for each skill -->
+          <div id="skill-boxes" class="checks"></div>
+        </fieldset>
+        <fieldset>
+          <legend>Can you join a team?</legend>
+          <div class="checks">
+            <label class="check"><input type="radio" name="free" value="Free now"> Free now</label>
+            <label class="check"><input type="radio" name="free" value="Free on weekends"> Free on weekends</label>
+            <label class="check"><input type="radio" name="free" value="Not looking"> Not looking</label>
+          </div>
+        </fieldset>
+        <button class="button">Save profile</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- Bottom bar -->
+  <footer>
+    <div class="container bar">
+      <span>DevConnect, a college project. The people and projects shown are examples.</span>
+      <a href="about.html">About and contact</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
